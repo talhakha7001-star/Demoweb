@@ -1,0 +1,62 @@
+.stuar{
+    border: 3px solid black;
+    width: 1335px;
+    height: 60px;
+    background-color: navy;
+}
+.logo{
+    float: left;
+    height: 60px;
+    width: 200px;
+    
+
+
+}
+.botton{
+    
+    float: right;
+    width:300px;
+    height: 60px;
+    text-align: center;
+}
+.navlink{
+    height: 100%;
+    width: 40%;
+    float: left;
+    padding-left: 200px;
+    
+    
+}
+.logo img{
+    height: 60px;
+    width: 60px;
+    padding-left: 40px;
+    
+}
+.navlink li{
+    display: inline-block;
+    padding-top: 5px;
+}
+.navlink li a{
+    text-decoration: none;
+    color:white;
+    font-size: 25px;
+    margin-left: 30px;
+}
+.botton button{
+    float: right;
+    color: black;
+    background-color: white;
+    font-size: x-large;
+    border-radius: 10px;
+    padding-top: 10px;
+    text-align: center;
+    margin-top: 8px;
+    margin-right: 10px;
+}
+.navlink li a :hover{ 
+    background-color:black ;
+    border-radius: 2px;
+    
+
+}
